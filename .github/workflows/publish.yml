@@ -23,13 +23,16 @@ jobs:
         run: bun run build
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # Skipped rather than failed when the deploy credential is absent, so a
+      # registry pull request still gets a validated, built feed.
       - name: Deploy worker
+        if: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       - name: Rebuild the website plugin directory
-        if: github.event_name != 'schedule'
+        if: ${{ github.event_name != 'schedule' && secrets.SITE_DISPATCH_TOKEN != '' }}
         run: |
           curl -sS -X POST \
             -H "Accept: application/vnd.github+json" \
