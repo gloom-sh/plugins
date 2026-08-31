@@ -6,8 +6,8 @@
   "compatibility_date": "2026-05-15",
   "routes": [
     {
-      "pattern": "plugins.gloom.sh/*",
-      "zone_name": "gloom.sh"
+      "pattern": "plugins.gloom.sh",
+      "custom_domain": true
     }
   ]
 }
