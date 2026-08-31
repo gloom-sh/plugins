@@ -1,0 +1,27 @@
+{
+  "id": "simplefin",
+  "name": "SimpleFIN",
+  "tagline": "Read-only investment sync through SimpleFIN Bridge",
+  "description": "Read-only investment position sync through SimpleFIN Bridge.",
+  "author": {
+    "name": "Gloom",
+    "github": "gloom-sh"
+  },
+  "categories": [
+    "broker"
+  ],
+  "targets": [
+    "cli",
+    "tui",
+    "desktop",
+    "web"
+  ],
+  "hosts": [],
+  "contributes": {
+    "panes": [],
+    "capabilities": [],
+    "broker": true
+  },
+  "tier": "official",
+  "bundled": true
+}

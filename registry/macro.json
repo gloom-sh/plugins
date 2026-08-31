@@ -1,0 +1,38 @@
+{
+  "id": "macro",
+  "name": "Macro",
+  "tagline": "Calendar, rates, volatility, credit, and auctions",
+  "description": "Economic calendar, rates, volatility, credit spreads, single-name CDS, Treasury auctions, earnings, IPOs, and live financial TV.",
+  "author": {
+    "name": "Gloom",
+    "github": "gloom-sh"
+  },
+  "categories": [
+    "macro"
+  ],
+  "targets": [
+    "cli",
+    "tui",
+    "desktop",
+    "web"
+  ],
+  "hosts": [],
+  "contributes": {
+    "panes": [
+      "econ-calendar",
+      "yield-curve",
+      "volatility-term-structure",
+      "credit-conditions",
+      "cds",
+      "treasury-auctions",
+      "earnings-calendar",
+      "earnings-calls",
+      "ipo-calendar",
+      "macro-tv"
+    ],
+    "capabilities": [],
+    "broker": false
+  },
+  "tier": "official",
+  "bundled": true
+}

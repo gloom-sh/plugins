@@ -1,0 +1,48 @@
+{
+  "id": "ticker-research",
+  "name": "Ticker Research",
+  "tagline": "The full company research workspace",
+  "description": "Company research workspace: overview, charts, financials, filings, ownership, options, analyst research, and events.",
+  "author": {
+    "name": "Gloom",
+    "github": "gloom-sh"
+  },
+  "categories": [
+    "research"
+  ],
+  "targets": [
+    "cli",
+    "tui",
+    "desktop",
+    "web"
+  ],
+  "hosts": [],
+  "contributes": {
+    "panes": [
+      "ticker-research",
+      "financial-analysis",
+      "quote-monitor",
+      "historical-prices",
+      "provider-search-results",
+      "chart-composer",
+      "data-catalog",
+      "options",
+      "options-calculator",
+      "analyst-research",
+      "equity-diagnostic",
+      "corporate-actions",
+      "relative-valuation",
+      "earnings-estimates",
+      "dividend-yield",
+      "holders",
+      "short-interest",
+      "thirteenf-funds",
+      "sec",
+      "insider"
+    ],
+    "capabilities": [],
+    "broker": false
+  },
+  "tier": "official",
+  "bundled": true
+}

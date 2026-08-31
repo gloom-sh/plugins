@@ -1,0 +1,28 @@
+{
+  "id": "ibkr",
+  "name": "Interactive Brokers",
+  "tagline": "Interactive Brokers market data, sync, and trading",
+  "description": "Interactive Brokers market data, account sync, and trading.",
+  "author": {
+    "name": "Gloom",
+    "github": "gloom-sh"
+  },
+  "categories": [
+    "broker",
+    "trading"
+  ],
+  "targets": [
+    "cli",
+    "tui",
+    "desktop",
+    "web"
+  ],
+  "hosts": [],
+  "contributes": {
+    "panes": [],
+    "capabilities": [],
+    "broker": true
+  },
+  "tier": "official",
+  "bundled": true
+}

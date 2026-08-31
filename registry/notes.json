@@ -1,0 +1,27 @@
+{
+  "id": "notes",
+  "name": "Notes",
+  "tagline": "Per-ticker markdown notes and a scratchpad",
+  "description": "Add markdown notes to your tickers.",
+  "author": {
+    "name": "Gloom",
+    "github": "gloom-sh"
+  },
+  "categories": [
+    "productivity"
+  ],
+  "targets": [
+    "cli",
+    "tui",
+    "desktop",
+    "web"
+  ],
+  "hosts": [],
+  "contributes": {
+    "panes": [],
+    "capabilities": [],
+    "broker": false
+  },
+  "tier": "official",
+  "bundled": true
+}

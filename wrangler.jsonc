@@ -1,0 +1,12 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "gloomberb-plugins",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-05-15",
+  "routes": [
+    {
+      "pattern": "plugins.gloom.sh/*",
+      "zone_name": "gloom.sh"
+    }
+  ]
+}

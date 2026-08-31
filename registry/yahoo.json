@@ -1,0 +1,30 @@
+{
+  "id": "yahoo",
+  "name": "Yahoo Fallback",
+  "tagline": "Delayed fallback quotes, fundamentals, and charts",
+  "description": "Built-in delayed fallback for quotes, fundamentals, charts, and unsupported cloud data.",
+  "author": {
+    "name": "Gloom",
+    "github": "gloom-sh"
+  },
+  "categories": [
+    "data"
+  ],
+  "targets": [
+    "cli",
+    "tui",
+    "desktop",
+    "web"
+  ],
+  "hosts": [],
+  "contributes": {
+    "panes": [],
+    "capabilities": [
+      "asset-data.yahoo",
+      "news.yahoo"
+    ],
+    "broker": false
+  },
+  "tier": "official",
+  "bundled": true
+}

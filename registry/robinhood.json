@@ -1,0 +1,27 @@
+{
+  "id": "robinhood",
+  "name": "Robinhood",
+  "tagline": "Read-only account and position sync for Robinhood",
+  "description": "Read-only account and position sync through Robinhood Trading MCP.",
+  "author": {
+    "name": "Gloom",
+    "github": "gloom-sh"
+  },
+  "categories": [
+    "broker"
+  ],
+  "targets": [
+    "cli",
+    "tui",
+    "desktop",
+    "web"
+  ],
+  "hosts": [],
+  "contributes": {
+    "panes": [],
+    "capabilities": [],
+    "broker": true
+  },
+  "tier": "official",
+  "bundled": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "polls",
+  "name": "Polls",
+  "tagline": "Political polling from VoteHub",
+  "description": "Political polls from VoteHub (CC BY 4.0)",
+  "author": {
+    "name": "Gloom",
+    "github": "gloom-sh"
+  },
+  "categories": [
+    "data"
+  ],
+  "targets": [
+    "cli",
+    "tui",
+    "desktop",
+    "web"
+  ],
+  "hosts": [],
+  "contributes": {
+    "panes": [
+      "polls"
+    ],
+    "capabilities": [],
+    "broker": false
+  },
+  "tier": "official",
+  "bundled": true
+}

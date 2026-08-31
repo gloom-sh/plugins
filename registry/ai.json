@@ -1,0 +1,27 @@
+{
+  "id": "ai",
+  "name": "AI",
+  "tagline": "Ask AI, an agent workspace, and an AI screener",
+  "description": "Use AI providers with your financial data.",
+  "author": {
+    "name": "Gloom",
+    "github": "gloom-sh"
+  },
+  "categories": [
+    "ai"
+  ],
+  "targets": [
+    "cli",
+    "tui",
+    "desktop",
+    "web"
+  ],
+  "hosts": [],
+  "contributes": {
+    "panes": [],
+    "capabilities": [],
+    "broker": false
+  },
+  "tier": "official",
+  "bundled": true
+}

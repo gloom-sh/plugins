@@ -1,0 +1,37 @@
+{
+  "id": "gloomberb-cloud",
+  "name": "Gloom Cloud",
+  "tagline": "Market data, macro, chat, and sync from Gloom Cloud",
+  "description": "Free market, macro, and chat services. Chat requires signup.",
+  "author": {
+    "name": "Gloom",
+    "github": "gloom-sh"
+  },
+  "categories": [
+    "data",
+    "cloud"
+  ],
+  "targets": [
+    "cli",
+    "tui",
+    "desktop",
+    "web"
+  ],
+  "hosts": [],
+  "contributes": {
+    "panes": [
+      "chat",
+      "account-management",
+      "buildout",
+      "congress-trades"
+    ],
+    "capabilities": [
+      "asset-data.gloomberb-cloud",
+      "news.gloomberb-cloud"
+    ],
+    "broker": false
+  },
+  "tier": "official",
+  "bundled": true,
+  "featured": true
+}

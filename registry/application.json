@@ -1,0 +1,32 @@
+{
+  "id": "application",
+  "name": "Application",
+  "tagline": "Layouts, help, changelog, and connections",
+  "description": "Core layout, help, and release information.",
+  "author": {
+    "name": "Gloom",
+    "github": "gloom-sh"
+  },
+  "categories": [
+    "core"
+  ],
+  "targets": [
+    "cli",
+    "tui",
+    "desktop",
+    "web"
+  ],
+  "hosts": [],
+  "contributes": {
+    "panes": [
+      "layout-marketplace",
+      "help",
+      "changelog",
+      "connections"
+    ],
+    "capabilities": [],
+    "broker": false
+  },
+  "tier": "official",
+  "bundled": true
+}

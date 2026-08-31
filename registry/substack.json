@@ -1,0 +1,30 @@
+{
+  "id": "substack",
+  "name": "Substack",
+  "tagline": "Read your Substack subscriptions in the terminal",
+  "description": "Authenticated Substack reader feed and subscriptions",
+  "author": {
+    "name": "Gloom",
+    "github": "gloom-sh"
+  },
+  "categories": [
+    "news",
+    "reading"
+  ],
+  "targets": [
+    "cli",
+    "tui",
+    "desktop",
+    "web"
+  ],
+  "hosts": [],
+  "contributes": {
+    "panes": [
+      "substack"
+    ],
+    "capabilities": [],
+    "broker": false
+  },
+  "tier": "official",
+  "bundled": true
+}

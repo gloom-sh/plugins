@@ -1,0 +1,27 @@
+{
+  "id": "debug",
+  "name": "Debug",
+  "tagline": "Debug log viewing and export",
+  "description": "View and export debug logs",
+  "author": {
+    "name": "Gloom",
+    "github": "gloom-sh"
+  },
+  "categories": [
+    "developer"
+  ],
+  "targets": [
+    "cli",
+    "tui",
+    "desktop",
+    "web"
+  ],
+  "hosts": [],
+  "contributes": {
+    "panes": [],
+    "capabilities": [],
+    "broker": false
+  },
+  "tier": "official",
+  "bundled": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "alerts",
+  "name": "Alerts",
+  "tagline": "Price triggers with desktop notifications",
+  "description": "Price trigger alerts with desktop notifications",
+  "author": {
+    "name": "Gloom",
+    "github": "gloom-sh"
+  },
+  "categories": [
+    "alerts"
+  ],
+  "targets": [
+    "cli",
+    "tui",
+    "desktop",
+    "web"
+  ],
+  "hosts": [],
+  "contributes": {
+    "panes": [],
+    "capabilities": [],
+    "broker": false
+  },
+  "tier": "official",
+  "bundled": true
+}

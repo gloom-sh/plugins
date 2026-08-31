@@ -1,0 +1,16 @@
+{
+  "name": "gloomberb-plugin-registry",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun scripts/build.ts",
+    "validate": "bun scripts/validate.ts",
+    "test": "bun test",
+    "deploy": "bun run build && wrangler deploy"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.14",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.92.0"
+  }
+}

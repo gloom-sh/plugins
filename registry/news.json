@@ -1,0 +1,33 @@
+{
+  "id": "news",
+  "name": "News",
+  "tagline": "Ticker news plus a configurable RSS wire",
+  "description": "View latest news for each ticker",
+  "author": {
+    "name": "Gloom",
+    "github": "gloom-sh"
+  },
+  "categories": [
+    "news"
+  ],
+  "targets": [
+    "cli",
+    "tui",
+    "desktop",
+    "web"
+  ],
+  "hosts": [],
+  "contributes": {
+    "panes": [
+      "ticker-news",
+      "news-top",
+      "news-feed",
+      "news-industry",
+      "news-breaking"
+    ],
+    "capabilities": [],
+    "broker": false
+  },
+  "tier": "official",
+  "bundled": true
+}
