@@ -108,6 +108,9 @@ async function validateOne(source: RegistrySource): Promise<string[]> {
     const scan = await scanImports(checkout);
     const derived = deriveTargets(scan);
 
+    // Only overclaiming is an error. A plugin may legitimately declare fewer
+    // targets than the scan derives — Substack is pure JavaScript but sends no
+    // CORS headers, which no import scan can see.
     if (source.targets) {
       const overclaimed = source.targets.filter((target) => !derived.includes(target));
       if (overclaimed.length > 0) {
@@ -115,6 +118,8 @@ async function validateOne(source: RegistrySource): Promise<string[]> {
           `claims targets [${overclaimed.join(", ")}] but ${scan.nonWebReasons[0] ?? "the source"} rules that out`,
         );
       }
+      const narrowed = derived.filter((target) => !source.targets!.includes(target));
+      if (narrowed.length > 0) console.log(`  narrowed by the author: drops ${narrowed.join(", ")}`);
     }
 
     // Any dependency beyond the host runtime is worth a human glance on the PR.
