@@ -1,28 +1,32 @@
 {
   "id": "ibkr",
   "name": "Interactive Brokers",
-  "tagline": "Interactive Brokers market data, sync, and trading",
-  "description": "Interactive Brokers market data, account sync, and trading.",
+  "tagline": "IBKR account sync over the Flex Web Service",
+  "description": "Account and position sync for Interactive Brokers using the Flex Web Service. Owns the IBKR broker profile; install IBKR Gateway alongside it for live data and trading.",
   "author": {
     "name": "Gloom",
     "github": "gloom-sh"
   },
   "categories": [
-    "broker",
-    "trading"
+    "broker"
   ],
   "targets": [
     "cli",
     "tui",
-    "desktop",
-    "web"
+    "desktop"
   ],
-  "hosts": [],
+  "hosts": [
+    "gdcdyn.interactivebrokers.com",
+    "ndcdyn.interactivebrokers.com"
+  ],
   "contributes": {
     "panes": [],
     "capabilities": [],
     "broker": true
   },
   "tier": "official",
-  "bundled": true
+  "bundled": false,
+  "repo": "gloom-sh/gloomberb-ibkr",
+  "ref": "v1.0.0",
+  "minGloomberb": "0.12.0"
 }

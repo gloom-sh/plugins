@@ -49,11 +49,15 @@ async function collectSourceFiles(dir: string, acc: string[] = []): Promise<stri
 }
 
 export function classifySpecifier(specifier: string, isTestFile: boolean): string | null {
+  // A test file never ships to a renderer, so nothing it imports constrains
+  // where the plugin can run. Counting them marked every plugin with a test
+  // touching the filesystem as desktop-only.
+  if (isTestFile) return null;
+
   const bare = specifier.startsWith("node:") ? specifier.slice("node:".length) : specifier;
 
   if (specifier.startsWith("node:") || NON_WEB_MODULES.has(bare)) return bare;
-  // Test files never ship to a renderer, so `bun:test` says nothing about targets.
-  if (specifier.startsWith("bun:") && !(isTestFile && specifier === "bun:test")) return specifier;
+  if (specifier.startsWith("bun:")) return specifier;
   return null;
 }
 

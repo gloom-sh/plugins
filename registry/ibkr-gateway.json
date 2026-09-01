@@ -1,0 +1,31 @@
+{
+  "id": "ibkr-gateway",
+  "name": "IBKR Gateway",
+  "tagline": "Live IBKR data, trading console, and order entry",
+  "description": "Live market data, the trading console, and order entry through IBKR Gateway or TWS. Requires the Interactive Brokers plugin, which owns the broker profile. Speaks the TWS API over a local TCP socket, so it runs in the terminal only.",
+  "repo": "gloom-sh/gloomberb-ibkr-gateway",
+  "ref": "v1.0.0",
+  "author": {
+    "name": "Gloom",
+    "github": "gloom-sh"
+  },
+  "categories": [
+    "broker",
+    "trading"
+  ],
+  "hosts": [],
+  "targets": [
+    "cli",
+    "tui"
+  ],
+  "contributes": {
+    "panes": [
+      "ibkr-trading"
+    ],
+    "capabilities": [],
+    "broker": false
+  },
+  "minGloomberb": "0.12.0",
+  "tier": "official",
+  "bundled": false
+}

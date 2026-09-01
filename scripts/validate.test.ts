@@ -20,10 +20,11 @@ describe("classifySpecifier", () => {
     expect(classifySpecifier("bun:test", false)).toBe("bun:test");
   });
 
-  test("ignores bun:test inside test files, which never reach a renderer", () => {
+  test("ignores everything inside a test file, which never reaches a renderer", () => {
     expect(classifySpecifier("bun:test", true)).toBeNull();
-    // Anything else from bun: still counts, even in a test file.
-    expect(classifySpecifier("bun:sqlite", true)).toBe("bun:sqlite");
+    expect(classifySpecifier("bun:sqlite", true)).toBeNull();
+    // A plugin whose only filesystem use is in a test still runs on the web.
+    expect(classifySpecifier("fs", true)).toBeNull();
   });
 
   test("allows the host API, react, and ordinary npm packages", () => {
