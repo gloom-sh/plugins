@@ -79,7 +79,7 @@ async function enrich(source: RegistrySource): Promise<RegistryPlugin> {
     source.ref
       ? github<{ sha: string }>(`/repos/${source.repo}/commits/${encodeURIComponent(source.ref)}`)
       : Promise.resolve(null),
-    fetchReadme(source.repo, source.ref),
+    fetchReadme(source.repo),
   ]);
 
   return {
@@ -92,9 +92,14 @@ async function enrich(source: RegistrySource): Promise<RegistryPlugin> {
   };
 }
 
-async function fetchReadme(repo: string, ref?: string): Promise<string | null> {
+/**
+ * Read from HEAD rather than the pinned ref. `commit` pins the code a user
+ * installs; the README is documentation, and pinning it means a docs fix stays
+ * invisible on the site until the author cuts a release.
+ */
+async function fetchReadme(repo: string): Promise<string | null> {
   const response = await fetch(
-    `https://raw.githubusercontent.com/${repo}/${ref ?? "HEAD"}/README.md`,
+    `https://raw.githubusercontent.com/${repo}/HEAD/README.md`,
     { headers: { "User-Agent": "gloomberb-plugin-registry" } },
   );
   if (!response.ok) return null;
